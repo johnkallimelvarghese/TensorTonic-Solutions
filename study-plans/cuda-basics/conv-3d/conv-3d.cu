@@ -38,8 +38,9 @@ extern "C" void solve(const float* input, const float* kernel, float* output, in
     int outD = D - kD + 1;
     int outH = H - kH + 1;
     int outW = W - kW + 1;
-    dim3 threads(8, 8, 8);
-    dim3 blocks((outW + 7) / 8, (outH + 7) / 8, (outD + 7) / 8);
+    //memory coalescing
+    dim3 threads(32,4,1);
+    dim3 blocks((outW + 31) / 32, (outH + 3) / 4, outD);
     conv3d_kernel<<<blocks, threads>>>(input, kernel, output, D, H, W, kD, kH, kW);
     cudaDeviceSynchronize();
 }
