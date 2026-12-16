@@ -27,6 +27,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Int8 Matmul with Per-Channel Scales | Quantize weights per output channel and activations per token to int8 in JAX, then run an int8 matmul with int32 accumulation under jit. | https://www.tensortonic.com/problems/jax-l06-int8-per-channel-quantization |
 | SARSA Update | Perform one on-policy SARSA action-value update from the observed reward and next selected action. | https://www.tensortonic.com/problems/sarsa-update |
 | Remove Duplicate Detections with Class-Aware NMS |  | https://www.tensortonic.com/projects/detector-back-half/det-class-nms |
+| Measure How Rollout Errors Compound |  | https://www.tensortonic.com/projects/world-model/world-compounding-error |
 | Fine-tuning Architecture | Build BERT fine-tuning utilities for freezing encoder layers and producing sequence or token classification logits. | https://www.tensortonic.com/research/bert/bert-fine-tuning |
 | Convolutional Block | Implement a ResNet convolutional block with a projected shortcut that matches changed spatial and channel dimensions. | https://www.tensortonic.com/research/resnet/resnet-conv-block |
 | Complete U-Net Network | Assemble U-Net encoder, bottleneck, decoder, skip-connection, and output stages while tracking valid-convolution shapes. | https://www.tensortonic.com/research/unet/unet-full-network |
